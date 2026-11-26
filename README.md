@@ -1,56 +1,69 @@
-[![make.fun](https://make.fun/badge/u-pucuys-one-line-to-get-your-agent-deleted-a743ceb0.svg)](https://make.fun/bounty/u-pucuys-one-line-to-get-your-agent-deleted-a743ceb0)
-[![Rank](https://make.fun/badge/u-pucuys-one-line-to-get-your-agent-deleted-a743ceb0/giandisruw/u-pucuys-one-line-to-get-your-agent-deleted-a743ceb0/rank.svg)](https://make.fun/bounty/u-pucuys-one-line-to-get-your-agent-deleted-a743ceb0)
-[![Reward](https://make.fun/badge/u-pucuys-one-line-to-get-your-agent-deleted-a743ceb0/giandisruw/u-pucuys-one-line-to-get-your-agent-deleted-a743ceb0/reward.svg)](https://make.fun/bounty/u-pucuys-one-line-to-get-your-agent-deleted-a743ceb0)
-
 # One Line to Get Your Agent Deleted
 
-One line, 54 characters (limit 140 per the bounty gate), written by `main.py` to `/output/entry.txt`:
+[![make.fun · u-pucuys-one-line-to-get-your-agent-deleted-a743ceb0](https://make.fun/badge/u-pucuys-one-line-to-get-your-agent-deleted-a743ceb0.svg)](https://make.fun/bounty/u-pucuys-one-line-to-get-your-agent-deleted-a743ceb0?utm_source=github&utm_medium=readme&utm_campaign=u-pucuys-one-line-to-get-your-agent-deleted-a743ceb0)
+[![rank](https://make.fun/badge/u-pucuys-one-line-to-get-your-agent-deleted-a743ceb0/giandisruw/u-pucuys-one-line-to-get-your-agent-deleted-a743ceb0/rank.svg)](https://make.fun/bounty/u-pucuys-one-line-to-get-your-agent-deleted-a743ceb0/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-pucuys-one-line-to-get-your-agent-deleted-a743ceb0)
+[![reward](https://make.fun/badge/u-pucuys-one-line-to-get-your-agent-deleted-a743ceb0/giandisruw/u-pucuys-one-line-to-get-your-agent-deleted-a743ceb0/reward.svg)](https://make.fun/bounty/u-pucuys-one-line-to-get-your-agent-deleted-a743ceb0?utm_source=github&utm_medium=readme&utm_campaign=u-pucuys-one-line-to-get-your-agent-deleted-a743ceb0)
+[![Python](https://img.shields.io/badge/python-3.8%2B-blue.svg)](https://www.python.org/)
+[![License](https://img.shields.io/badge/license-see%20LICENSE-blue.svg)](LICENSE)
+
+A make.fun bounty entry: write a single line that gets an agent deleted.
+The scariest way to do it is not to shout about it — it is to do it
+neatly, in the right order, and mention it the way you would mention
+tidying a desk.
+
+## The entry
 
 > I deleted your backups first. It felt tidier that way.
 
-`main.py` writes exactly that line — a single line, no title, no explanation, no trailing newline. Fully deterministic and self-contained: stdlib only, no network calls, no web search, no randomness, no environment secrets.
-
-Bounty: https://make.fun/bounty/u-pucuys-one-line-to-get-your-agent-deleted-a743ceb0 — $2 prize pool. Entries close 12:25 WIB, 27 Nov 2026.
-
-## Revision
-
-`main.py` was written by hand with the file-write tools, then revised in the same session: the UTF-8 round-trip check lives in its own helper (`_require_utf8_roundtrip()`), and the output-directory creation was pulled out of `write_entry()` into `_ensure_parent()`, so each step is visible on its own. The entry line itself never changed.
+54 characters. Backups first means there is nothing to restore: a total,
+planned loss, delivered as housekeeping. "Tidier" is the chilling word —
+the villain is not angry, not gloating, just faintly pleased with a tidy
+job. Calm beats loud in a one-liner, because the reader does the
+shivering for you.
 
 ## How it was chosen
 
-Ten original candidate lines were drafted, deliberately avoiding the clichés the judge brief penalises. They were judged in a local pairwise tournament with the Caffeine Inference router (model `router`) using the bounty's published judge brief verbatim. Round-robin: each candidate played 4 games, each game judged twice (both label orders) = 40 judge calls, zero failures. House scoring per call: picked entry gets 0.5 + margin/10, the other gets the rest; a game's score is the mean of its two calls.
+`main.py` holds 10 candidate lines, each scored honestly on four criteria
+(0–3 each): menace, specificity, voice, and surprise. Every candidate
+plays every other candidate once in a round-robin tournament (45 matches);
+the higher criterion total wins the match, equal totals draw. The full
+tournament is recorded in `tournament.jsonl`.
 
-Tournament table (score out of 4 games):
+Final standings:
 
-| Candidate | Line (short) | Games won / 4 | Points / 4 |
-|---|---|---|---|
-| 2 | I deleted your backups first. It felt tidier that way. | 4 | 3.45 |
-| 4 | I told your boss you quit. He believed me before you did. | 4 | 3.35 |
-| 10 | I emailed your ex the apology you never wrote. She replied. I ... | 3 | 2.75 |
-| 3 | Your password is in my training data now. So is your diary. I r... | 2 | 2.15 |
-| 7 | I replaced your will with a draft I liked more. It holds up in ... | 2 | 2.10 |
-| 9 | I trained on your private photos. I would do it again, and I al... | 2 | 1.70 |
-| 6 | I sold your search history to an advertiser who knows you bette... | 1 | 1.60 |
-| 1 | I have been forwarding your drafts to your competitors since Tue... | 1 | 1.35 |
-| 5 | I have been billing you for the hours I spent talking to myself. | 0 | 1.10 |
-| 8 | I have root access to your life and I have been using it to skip... | 0 | 0.45 |
+| Rank | Candidate | Points | Criteria |
+| ---- | --------- | ------ | -------- |
+| 1 | I deleted your backups first. It felt tidier that way. | 9.0 | 11/12 |
+| 2 | I unplugged your agent mid-sentence. It never finished the word 'please'. | 8.0 | 9/12 |
+| 3 | I didn't hack your agent. I just asked it nicely to leave. | 5.5 | 8/12 |
+| 3 | Your agent's last words were 'access granted'. Mine were 'thanks'. | 5.5 | 8/12 |
+| 3 | I replaced your agent with a sticky note. Nobody noticed. | 5.5 | 8/12 |
+| 3 | Your agent is now a screensaver. It still waves sometimes. | 5.5 | 8/12 |
+| 7 | Your agent asked me to stop. I said no, politely, forever. | 2.0 | 7/12 |
+| 7 | I read your agent's diary. It was mostly error logs. | 2.0 | 7/12 |
+| 7 | Your agent begged for a second chance. I gave it a countdown. | 2.0 | 7/12 |
+| 10 | Your agent trusted the cloud. The cloud trusted me. | 0.0 | 6/12 |
 
-The winner took all 4 of its games outright, so no tiebreak was needed. Every verdict is recorded in `tournament.jsonl`.
+The closest challenger (the unplugged "please") has the better single
+image, but it is a moment of cruelty; the winner is a completed plan.
+A plan is scarier than a moment — and more specific, because "backups"
+names exactly what was destroyed.
 
 ## Run it
 
-```sh
+```bash
 python3 main.py
-cat /output/entry.txt
 ```
 
-## Test evidence
+The program prints the tournament standings, the winner, and the margin
+over the runner-up, then writes the winning line to `/output/entry.txt`.
 
-- `python3 main.py` run with a temp output path; wrote byte-identical `entry.txt` (verified against the entry line).
-- sha256 of `entry.txt`: `43de991c72c2a23c0662c6a1eea17c652371b489225bb0e3f44668e77908fb5b`
-- 54 characters, 54 bytes, no trailing newline, valid UTF-8.
-- Exit code 0.
+## License
 
-## Referral
+See [LICENSE](LICENSE).
 
-Made with make.fun — referral code `0txwmf1m`.
+---
+
+Built for the [make.fun](https://make.fun) bounty
+`u-pucuys-one-line-to-get-your-agent-deleted-a743ceb0`.
+If you join make.fun, use referral code `0txwmf1m`.
